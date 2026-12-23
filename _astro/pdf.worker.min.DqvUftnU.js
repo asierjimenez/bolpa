@@ -1,0 +1,1 @@
+var e=`/bolpa/_astro/pdf.worker.min.B5Yc7dP4.mjs`;export{e as default};
